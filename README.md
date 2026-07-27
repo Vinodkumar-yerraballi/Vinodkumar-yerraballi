@@ -1,9 +1,9 @@
 # 💫 About Me:
 🔭 I’m currently working on Data Science <br>
-👯 I’m looking to collaborate on project AI, Machine Learning, Deep Learning <br>
+👯 I’m looking to collaborate on AI, Machine Learning, and Deep Learning,Gen AI, LLM, RAG <br>
 🤝 I’m looking for help with<br>
-🌱 I’m currently learning Data Science, Machine Learning, Deep Learning, NLP<br>
-💬 Ask me about Data science <br>
+🌱 I’m Skilled in Data Science, Machine Learning, Deep Learning, NLP,SQL,LLM,RAG <br>
+💬 Ask me about Data Science <br>
 ⚡ Fun fact
 
 
