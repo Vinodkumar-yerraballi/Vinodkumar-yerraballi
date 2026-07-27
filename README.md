@@ -29,7 +29,7 @@
 
 ## 🔭 Completed project
 
-- language detection[language_detection](https://github.com/Vinodkumar-yerraballi/language_detection)
+- Medical Chat bot[Medical Chat Bot](https://github.com/Vinodkumar-yerraballi/Medical-Chat-agent)
 - House price prediction[house_price_prediction](https://github.com/Vinodkumar-yerraballi/House_price_predicton)
 - Email spam classification[Email_classification](https://github.com/Vinodkumar-yerraballi/Email_classifier)
 - Sentimental analysis[Sentimental_analysis](https://github.com/Vinodkumar-yerraballi/Sentiment_analysis)
