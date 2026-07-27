@@ -29,12 +29,12 @@
 
 ## 🔭 Completed project
 
-- Medical Chat bot[Medical Chat Bot](https://github.com/Vinodkumar-yerraballi/Medical-Chat-agent)
-- House price prediction[house_price_prediction](https://github.com/Vinodkumar-yerraballi/House_price_predicton)
-- Email spam classification[Email_classification](https://github.com/Vinodkumar-yerraballi/Email_classifier)
-- Sentimental analysis[Sentimental_analysis](https://github.com/Vinodkumar-yerraballi/Sentiment_analysis)
-- Car price prediction[Car_price_prediction](https://github.com/Vinodkumar-yerraballi/Car_Price_Prediction)
-- Flight price prediction[Flight_price_prediction](https://github.com/Vinodkumar-yerraballi/flight_price_prediction)
+- Medical Chatbot  [Medical Chat Bot](https://github.com/Vinodkumar-yerraballi/Medical-Chat-agent)
+- House price prediction [house_price_prediction](https://github.com/Vinodkumar-yerraballi/House_price_predicton)
+- Email spam classification  [Email_classification](https://github.com/Vinodkumar-yerraballi/Email_classifier)
+- Sentimental analysis  [Sentimental_analysis](https://github.com/Vinodkumar-yerraballi/Sentiment_analysis)
+- Car price prediction  [Car_price_prediction](https://github.com/Vinodkumar-yerraballi/Car_Price_Prediction)
+- Flight price prediction  [Flight_price_prediction](https://github.com/Vinodkumar-yerraballi/flight_price_prediction)
 
 
 
