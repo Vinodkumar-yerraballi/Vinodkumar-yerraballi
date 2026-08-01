@@ -30,7 +30,7 @@
 ## 🔭 Completed project
 
 - Medical Chatbot  [Medical Chat Bot](https://github.com/Vinodkumar-yerraballi/Medical-Chat-agent)
-- House price prediction [house_price_prediction](https://github.com/Vinodkumar-yerraballi/House_price_predicton)
+- Diabetes prediction [Diabetes](https://github.com/Vinodkumar-yerraballi/Daibates-Prediction)
 - Email spam classification  [Email_classification](https://github.com/Vinodkumar-yerraballi/Email_classifier)
 - Sentimental analysis  [Sentimental_analysis](https://github.com/Vinodkumar-yerraballi/Sentiment_analysis)
 - Car price prediction  [Car_price_prediction](https://github.com/Vinodkumar-yerraballi/Car_Price_Prediction)
