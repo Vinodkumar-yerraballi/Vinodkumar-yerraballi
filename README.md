@@ -116,119 +116,18 @@ I'm interested in building useful technology, learning through real-world projec
 
 ## 🚀 Featured Projects
 
-### 🧠 1. Medical Chat Agent — AI-Powered Document Assistant
+A selection of projects demonstrating my work in AI engineering, machine learning, NLP, and Python automation.
 
-An AI-powered question-answering application that allows users to interact with medical documents using natural language.
+| Project | Description | Technologies |
+|---|---|---|
+| [Medical Chat Agent](https://github.com/Vinodkumar-yerraballi/Medical-Chat-agent) | RAG-based chatbot for retrieving information from medical documents and generating context-aware responses. | Python, Flask, LangChain, Gemini, Pinecone |
+| [AI Job Search Assistant](https://github.com/Vinodkumar-yerraballi/Naukri-Automatic-profie-updation) | Job discovery, explainable profile matching, job tracking, and automated reporting. | Python, SQLite, Streamlit, Excel |
+| [Sentiment Analysis](https://github.com/Vinodkumar-yerraballi/Sentiment_analysis) | NLP-based sentiment classification with an API, web interface, and text summarisation. | Python, TF-IDF, LinearSVC, FastAPI |
+| [Email Classification](https://github.com/Vinodkumar-yerraballi/Email_classifier) | Email spam classification with experiments across multiple machine learning algorithms. | Python, NLP, scikit-learn, XGBoost |
+| [Flight Price Prediction](https://github.com/Vinodkumar-yerraballi/flight_price_prediction) | Flight fare prediction using regression models and hyperparameter tuning. | Python, Pandas, scikit-learn, Streamlit |
 
-**Key Features**
-- PDF document ingestion and text extraction.
-- Document chunking and embedding generation.
-- Semantic retrieval using a vector database.
-- Context-aware answers generated using an LLM.
+**More repositories:** [Explore all my projects →](https://github.com/Vinodkumar-yerraballi?tab=repositories)
 
-**Tech Stack:** Python, Flask, LangChain, Google Gemini, Pinecone, Hugging Face Embeddings.
-
-[<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" alt="View Medical Chat Agent" />](https://github.com/Vinodkumar-yerraballi/Medical-Chat-agent)
-
----
-
-### 💬 2. Sentiment Analysis — NLP Application
-
-An end-to-end sentiment analysis application that processes text and predicts sentiment using machine learning.
-
-**Key Features**
-- Text preprocessing and tokenisation.
-- TF-IDF feature extraction.
-- LinearSVC-based sentiment classification.
-- FastAPI backend and Streamlit frontend.
-- Text summarisation functionality and Chrome extension.
-
-**Tech Stack:** Python, NLTK, TF-IDF, scikit-learn, LinearSVC, FastAPI, Streamlit.
-
-[<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" alt="View Sentiment Analysis" />](https://github.com/Vinodkumar-yerraballi/Sentiment_analysis)
-
----
-
-### 📧 3. Email Classification — Machine Learning
-
-A text classification project that applies machine learning algorithms to classify email messages.
-
-**Key Features**
-- Text cleaning and preprocessing.
-- Feature extraction from text.
-- Experimentation with multiple classification algorithms.
-- Model comparison and interactive prediction interface.
-
-**Tech Stack:** Python, NLP, scikit-learn, Logistic Regression, Decision Tree, Random Forest, XGBoost, Streamlit.
-
-[<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" alt="View Email Classifier" />](https://github.com/Vinodkumar-yerraballi/Email_classifier)
-
----
-
-### 🤖 4. Naukri Job Search Automation — Intelligent Job Matching
-
-A Python-based job discovery and matching project designed to make job searching more organised and efficient.
-
-**Key Features**
-- Job discovery from supported job portals and configured company career pages.
-- Role, skills, experience, education, and location matching.
-- Explainable job scoring to help evaluate opportunities.
-- SQLite-based job tracking.
-- Excel reporting and automation workflows.
-
-**Tech Stack:** Python, SQLite, Excel, Streamlit, GitHub Actions.
-
-[<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" alt="View Naukri Automation" />](https://github.com/Vinodkumar-yerraballi/Naukri-Automatic-profie-updation)
-
----
-
-### ✈️ 5. Flight Price Prediction — Regression
-
-A machine learning project that estimates flight ticket prices using available flight-related features.
-
-**Key Features**
-- Data cleaning and preprocessing.
-- Exploratory data analysis.
-- Regression model development.
-- Hyperparameter tuning with GridSearchCV.
-- Interactive prediction application.
-
-**Tech Stack:** Python, Pandas, NumPy, scikit-learn, GridSearchCV, Streamlit.
-
-[<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" alt="View Flight Price Prediction" />](https://github.com/Vinodkumar-yerraballi/flight_price_prediction)
-
----
-
-### 🚗 6. Car Price Prediction — Predictive Modelling
-
-A machine learning application that estimates vehicle prices based on relevant vehicle attributes.
-
-**Key Features**
-- Data preprocessing and feature preparation.
-- Regression-based prediction.
-- Model development and evaluation.
-- Interactive application.
-
-**Tech Stack:** Python, Pandas, scikit-learn, Streamlit.
-
-[<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" alt="View Car Price Prediction" />](https://github.com/Vinodkumar-yerraballi/Car_Price_Prediction)
-
----
-
-<details>
-<summary><b>📚 Explore More Projects and Repositories</b></summary>
-
-| Repository | Project Area |
-|---|---|
-| [Daibates-Prediction](https://github.com/Vinodkumar-yerraballi/Daibates-Prediction) | Diabetes prediction |
-| [Pesonal-Projects](https://github.com/Vinodkumar-yerraballi/Pesonal-Projects) | Data Science project collection |
-| [end_to_end_mlproject](https://github.com/Vinodkumar-yerraballi/end_to_end_mlproject) | End-to-end ML workflow |
-| [Loan_status_prediction](https://github.com/Vinodkumar-yerraballi/Loan_status_prediction) | Loan status classification |
-| [Salary_Prediction_Project](https://github.com/Vinodkumar-yerraballi/Salary_Prediction_Project) | Salary prediction |
-
-</details>
-
----
 
 ## 🚉 Featured Repository Metro Cards
 
